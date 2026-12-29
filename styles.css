@@ -624,6 +624,19 @@ code {
   color: var(--accent);
 }
 
+.social-links a[href^='mailto:'] {
+  color: var(--accent);
+}
+
+.social-links a[href^='mailto:'] span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.social-links a[href^='mailto:']:hover {
+  color: var(--accent-hover);
+}
+
 /* ==========================================================================
    About Section
    ========================================================================== */
