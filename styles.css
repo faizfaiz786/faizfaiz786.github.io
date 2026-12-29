@@ -75,6 +75,7 @@ body {
   color: var(--text);
   background-color: var(--bg);
   color-scheme: dark;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -1373,6 +1374,12 @@ code {
 }
 
 @media (min-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1120px) {
   .nav-toggle {
     display: none;
   }
@@ -1396,9 +1403,5 @@ code {
     padding: 6px 9px;
     font-size: 0.86rem;
     white-space: nowrap;
-  }
-
-  .projects-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
