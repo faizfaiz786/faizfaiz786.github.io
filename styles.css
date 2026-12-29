@@ -1095,7 +1095,7 @@ code {
   font-size: 0.92rem;
 }
 
-.form-success a:not(.copy-btn) {
+.form-success a:not(.copy-btn):not(.email-inherit-link) {
   color: var(--success);
   font-weight: 600;
   text-decoration: underline;
@@ -1156,6 +1156,18 @@ code {
 
 .form-recipient strong {
   color: var(--text);
+}
+
+.email-inherit-link {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.email-inherit-link:hover {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .form-success-actions {
